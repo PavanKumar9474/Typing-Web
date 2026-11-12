@@ -221,7 +221,6 @@ export default function Dashboard({
                   <p className="text-[10px] text-gray-500 mt-1">Type at velocity to drift past highway blockades.</p>
                 </div>
               </button>
-
               {/* Multiplayer node */}
               <button 
                 onClick={() => onNavigate('multiplayer')}
@@ -235,7 +234,6 @@ export default function Dashboard({
                   <p className="text-[10px] text-gray-500 mt-1">Test speeds live in multiplayer speed runs.</p>
                 </div>
               </button>
-
               {/* Customization Store node */}
               <button 
                 onClick={() => onNavigate('store')}
