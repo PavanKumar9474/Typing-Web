@@ -107,7 +107,6 @@ Just open:
 ```
 index.html
 ```
-
 or
 
 ```
